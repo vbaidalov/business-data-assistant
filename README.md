@@ -4,7 +4,7 @@
 
 **English summary:** A learning-oriented read-only business data gateway with FastAPI, SQLite, validated tool routing, optional OpenAI-compatible LLM integration, and automated tests.
 
-> Статус: первый рабочий прототип, разработанный с помощью ИИ-ассистента. Не коммерческий проект; не используется в production. Перед добавлением в личное портфолио необходимо самостоятельно запустить, изучить и изменить его.
+
 
 ## Что демонстрирует
 
